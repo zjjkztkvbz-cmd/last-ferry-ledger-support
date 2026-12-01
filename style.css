@@ -1,0 +1,27 @@
+:root {
+  color-scheme: light;
+  background: #f9fbfa;
+  color: #172b2b;
+  font: 1rem/1.65 system-ui, sans-serif;
+}
+
+main {
+  max-width: 42rem;
+  padding: 3rem 1.25rem;
+  margin: auto;
+}
+
+h1 {
+  font: 700 2.2rem/1.12 Georgia, serif;
+  margin: .25rem 0 1.5rem;
+}
+
+h2 {
+  font-size: 1.2rem;
+  margin: 1.6rem 0 .4rem;
+}
+
+p { margin: 0 0 .9rem; }
+a { color: #14645c; text-underline-offset: .15em; overflow-wrap: anywhere; }
+.label { font-size: .9rem; font-weight: 650; color: #516765; }
+footer { border-top: 1px solid #b9cfca; padding-top: 1rem; margin-top: 2rem; }
